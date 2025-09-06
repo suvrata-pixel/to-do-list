@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/suvrata-pixel/to-do-list.git/static/css/main.d4e1eb1c.css",
-    "main.js": "/suvrata-pixel/to-do-list.git/static/js/main.bbd2af4c.js",
-    "static/js/453.2c4d6784.chunk.js": "/suvrata-pixel/to-do-list.git/static/js/453.2c4d6784.chunk.js",
-    "index.html": "/suvrata-pixel/to-do-list.git/index.html",
-    "main.d4e1eb1c.css.map": "/suvrata-pixel/to-do-list.git/static/css/main.d4e1eb1c.css.map",
-    "main.bbd2af4c.js.map": "/suvrata-pixel/to-do-list.git/static/js/main.bbd2af4c.js.map",
-    "453.2c4d6784.chunk.js.map": "/suvrata-pixel/to-do-list.git/static/js/453.2c4d6784.chunk.js.map"
+    "main.css": "/suvrata-pixel/to-do-list/static/css/main.d4e1eb1c.css",
+    "main.js": "/suvrata-pixel/to-do-list/static/js/main.d86163f0.js",
+    "static/js/453.2c4d6784.chunk.js": "/suvrata-pixel/to-do-list/static/js/453.2c4d6784.chunk.js",
+    "index.html": "/suvrata-pixel/to-do-list/index.html",
+    "main.d4e1eb1c.css.map": "/suvrata-pixel/to-do-list/static/css/main.d4e1eb1c.css.map",
+    "main.d86163f0.js.map": "/suvrata-pixel/to-do-list/static/js/main.d86163f0.js.map",
+    "453.2c4d6784.chunk.js.map": "/suvrata-pixel/to-do-list/static/js/453.2c4d6784.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.d4e1eb1c.css",
-    "static/js/main.bbd2af4c.js"
+    "static/js/main.d86163f0.js"
   ]
 }
